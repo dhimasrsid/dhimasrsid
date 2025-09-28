@@ -8,6 +8,8 @@ I'm passionate about **building cool stuff**, exploring new tech, and connecting
 - 🎨 I love blending art & technology to create something unique
 - 🤝 Always open for collaboration and fresh perspectives
 - 💡 Ask me anything about programming, design, or random fun facts!
+- 📫 Reach me at: [dhimasrd8@gmail.com](mailto:dhimasrd8@gmail.com)
+- 📷 Find me on Instagram: [@dhimasrsid](https://instagram.com/dhimasrsid)
 - ⚡ Fun fact: I believe coffee fuels innovation ☕✨
 
 ---
